@@ -25,7 +25,7 @@ What you can find here is a starter [Nuxt](https://nuxt.com/) app with [`@vuehou
 
 ## Prerequisites
 
-Node.js `^20.22.3` or `^22.22.0`, and pnpm `^11.29.0` (see `package.json`).
+Node.js `^22.22.0`, and pnpm `^11.29.0` (see `package.json`).
 
 ## Get the code
 
