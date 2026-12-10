@@ -13,7 +13,7 @@
 
 Write Markdown - or let your agent do it. DocLayer turns it into a stunning knowledge base.
 
-[Documentation](https://doclayer.dev/docs) · [Changelog](https://github.com/vuehouse/doclayer/releases) · [Boilerplate](https://github.com/vuehouse/doclayer-bp) · [Discord](https://discord.gg/EemSKTJvU) · [Blog](https://doclayer.dev/blog)
+[Documentation](https://doclayer.dev/docs/getting-started) · [Github](https://github.com/vuehouse/doclayer) · [Changelog](https://github.com/vuehouse/doclayer/releases) · [Discord](https://discord.gg/HTUaqCmGD8) · [Blog](https://doclayer.dev/blog)
 
 </div>
 
